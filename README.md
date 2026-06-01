@@ -118,8 +118,8 @@ docker-compose down -v
 
 ```bash
 cd Shlav5
-pip install -r requirements.txt
-python app.py
+py -m pip install -r requirements.txt
+py app.py
 ```
 
 ### 3. Access pgAdmin (Web)

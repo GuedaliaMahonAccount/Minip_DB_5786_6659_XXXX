@@ -25,7 +25,7 @@ SELECT
     'Med_' || i, 
     'Ingredient_' || i, 
     (ARRAY['mg','ml','Tablet'])[ (i % 3) + 1 ],
-    '2025-01-01'::date + (random() * 1000)::int
+    '2020-01-01'::date + (random() * 1000)::int
 FROM generate_series(1, 500) AS i;
 
 -- 3. VACCINATION (500 rows)
